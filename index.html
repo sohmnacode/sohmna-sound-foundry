@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sohmna Sound Foundry</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body, #root { width: 100%; min-height: 100vh; background: #08070e; }
+    /* macOS traffic light drag region */
+    .electron-drag { -webkit-app-region: drag; height: 32px; position: fixed; top: 0; left: 0; right: 0; z-index: 9999; }
+    .electron-drag button, .electron-drag input, .electron-drag a { -webkit-app-region: no-drag; }
+  </style>
+</head>
+<body>
+  <div id="electron-titlebar" class="electron-drag"></div>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
